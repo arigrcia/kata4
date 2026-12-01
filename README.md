@@ -59,4 +59,4 @@ La versión final está en `master`.
 
 ## Vídeo
 
-[Enlace al vídeo](PEGAR_AQUI_EL_ENLACE)
+https://youtu.be/LC2tGbYrJdk
